@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCC - Jaimilton Ambrosio dos Anjos</title>
+    <style>
+        /* Estética inspirada no Designboom */
+        :root {
+            --black: #000000;
+            --white: #ffffff;
+            --gray: #f2f2f2;
+            --text-gray: #666;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--white);
+            color: var(--black);
+            line-height: 1.6;
+        }
+
+        /* Header Estilo Minimalista */
+        header {
+            border-bottom: 2px solid var(--black);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            background: white;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 24px;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: -1px;
+            margin: 0;
+        }
+
+        .category-tag {
+            background: var(--black);
+            color: white;
+            padding: 5px 10px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Layout de Grade */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 5%;
+        }
+
+        /* Hero Section - Título do TCC */
+        .hero {
+            margin-bottom: 60px;
+        }
+
+        .hero h2 {
+            font-size: clamp(32px, 5vw, 64px);
+            line-height: 1.1;
+            font-weight: 800;
+            margin: 20px 0;
+            text-transform: uppercase;
+        }
+
+        .meta-info {
+            font-size: 14px;
+            color: var(--text-gray);
+            border-top: 1px solid #ddd;
+            padding-top: 10px;
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Seções de Conteúdo */
+        section {
+            margin-bottom: 80px;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+        }
+
+        @media (max-width: 768px) {
+            section { grid-template-columns: 1fr; }
+        }
+
+        section h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            border-top: 4px solid var(--black);
+            padding-top: 10px;
+            margin: 0;
+        }
+
+        .content {
+            font-size: 18px;
+            color: #333;
+        }
+
+        .summary-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .summary-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: white;
+            padding: 60px 5%;
+            text-align: center;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DESIGN + TURISMO</h1>
+        <div class="category-tag">TCC / ACADÊMICO</div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <p style="color: var(--text-gray); font-weight: bold;">INSTITUTO FEDERAL DE MATO GROSSO</p>
+            <h2>Termos Técnicos na Área de Turismo: a construção de corpus linguístico</h2>
+            <div class="meta-info">
+                <span>AUTOR: JAIMILTON AMBROSIO DOS ANJOS</span>
+                <span>CUIABÁ - 2026</span>
+                <span>BACHARELADO EM TURISMO</span>
+            </div>
+        </div>
+
+        <section>
+            <h3>Resumo</h3>
+            <div class="content">
+                Neste artigo descrevemos os procedimentos de elaboração de corpus linguístico para o desenvolvimento de recursos pedagógicos, no modelo de glossário de termos técnicos, na área de Turismo, a partir de documentos oficiais e acadêmicos.
+                <p><strong>Palavras-chave:</strong> Turismo, Corpus Linguístico, Termos Técnicos, Recursos Pedagógicos.</p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Estrutura</h3>
+            <div class="content">
+                <ul class="summary-list">
+                    <li>01. INTRODUÇÃO</li>
+                    <li>02. DESENVOLVIMENTO</li>
+                    <li>03. CONCLUSÃO</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h3>01. Introdução</h3>
+            <div class="content">
+                A terminologia técnica no turismo é fundamental para a formação de profissionais qualificados. Este trabalho utiliza ferramentas computacionais para organizar esse vocabulário de forma pedagógica, facilitando o ensino e a aprendizagem na área de hospitalidade.
+            </div>
+        </section>
+
+        <section>
+            <h3>02. Desenvolvimento</h3>
+            <div class="content">
+                A pesquisa envolveu a coleta de dados de trabalhos de conclusão de curso e documentos do IFMT. Foram analisados termos isolados e compostos, como "agência de turismo" e "culinária cuiabana", utilizando métodos de extração automática para identificar a relevância terminológica.
+            </div>
+        </section>
+
+        <section>
+            <h3>03. Conclusão</h3>
+            <div class="content">
+                Conclui-se que a estruturação de um corpus linguístico específico para o turismo provê uma base sólida para a criação de materiais didáticos mais precisos, auxiliando alunos e docentes na padronização de termos técnicos do setor.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 JAIMILTON ANJOS - IFMT TURISMO
+    </footer>
+
+</body>
+</html>
